@@ -1,7 +1,16 @@
-// CF Launchpad — Cloudflare Pages 部署配置
+// 由 Aurora Launchpad 自动生成的标准 Cloudflare 配置
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "cf-launchpad",
   "compatibility_date": "2025-11-04",
-  "pages_build_output_dir": "dist/client"
+  "main": "src/index.ts",
+  "assets": {
+    "directory": "dist/client"
+  },
+  "routes": [
+    {
+      "pattern": "launchpad.hantao1205.de5.net",
+      "custom_domain": true
+    }
+  ]
 }
