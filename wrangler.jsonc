@@ -9,7 +9,7 @@
   },
   "routes": [
     {
-      "pattern": "launchpad.hantao1205.de5.net",
+      "pattern": "launchpad.hongcha.ggff.net",
       "custom_domain": true
     }
   ]
